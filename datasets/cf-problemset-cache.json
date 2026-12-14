@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-07T07:14:51.755Z",
+  "fetchedAt": "2026-12-14T07:55:15.753Z",
   "platform": "codeforces",
-  "count": 11555,
+  "count": 11585,
   "problems": [
     {
       "id": "codeforces-2285A-composite-permutation",
@@ -27333,6 +27333,85 @@
       "source": "codeforces-api"
     },
     {
+      "id": "codeforces-2295F-monkey-jumps",
+      "platform": "codeforces",
+      "platformId": "2295F",
+      "title": "Monkey Jumps",
+      "url": "https://codeforces.com/problemset/problem/2295/F",
+      "difficulty": "900",
+      "rating": 900,
+      "topics": [
+        "binary-search",
+        "dfs-and-similar",
+        "graphs",
+        "implementation",
+        "shortest-paths",
+        "two-pointers"
+      ],
+      "patterns": [
+        "binary search"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2295B-banana-boxes",
+      "platform": "codeforces",
+      "platformId": "2295B",
+      "title": "Banana Boxes",
+      "url": "https://codeforces.com/problemset/problem/2295/B",
+      "difficulty": "900",
+      "rating": 900,
+      "topics": [
+        "implementation",
+        "math",
+        "sortings"
+      ],
+      "patterns": [
+        "implementation",
+        "math"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2295A-keys-and-lockers",
+      "platform": "codeforces",
+      "platformId": "2295A",
+      "title": "Keys and Lockers",
+      "url": "https://codeforces.com/problemset/problem/2295/A",
+      "difficulty": "900",
+      "rating": 900,
+      "topics": [
+        "implementation",
+        "math"
+      ],
+      "patterns": [
+        "implementation",
+        "math"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
       "id": "codeforces-2294F-homecoming",
       "platform": "codeforces",
       "platformId": "2294F",
@@ -27501,6 +27580,81 @@
       ],
       "patterns": [
         "data structures",
+        "implementation"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282C-white-regions",
+      "platform": "codeforces",
+      "platformId": "2282C",
+      "title": "White Regions",
+      "url": "https://codeforces.com/problemset/problem/2282/C",
+      "difficulty": "900",
+      "rating": 900,
+      "topics": [
+        "*special",
+        "greedy",
+        "implementation"
+      ],
+      "patterns": [
+        "greedy"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282B-subscription-extensions",
+      "platform": "codeforces",
+      "platformId": "2282B",
+      "title": "Subscription Extensions",
+      "url": "https://codeforces.com/problemset/problem/2282/B",
+      "difficulty": "900",
+      "rating": 900,
+      "topics": [
+        "*special",
+        "implementation"
+      ],
+      "patterns": [
+        "*special",
+        "implementation"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282A-nearest-exit",
+      "platform": "codeforces",
+      "platformId": "2282A",
+      "title": "Nearest Exit",
+      "url": "https://codeforces.com/problemset/problem/2282/A",
+      "difficulty": "900",
+      "rating": 900,
+      "topics": [
+        "*special",
+        "implementation"
+      ],
+      "patterns": [
+        "*special",
         "implementation"
       ],
       "companies": [],
@@ -47326,6 +47480,290 @@
       "source": "codeforces-api"
     },
     {
+      "id": "codeforces-2296M-matching-skies",
+      "platform": "codeforces",
+      "platformId": "2296M",
+      "title": "Matching Skies",
+      "url": "https://codeforces.com/problemset/problem/2296/M",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "constructive-algorithms"
+      ],
+      "patterns": [
+        "constructive algorithms"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296L-library-of-infinity",
+      "platform": "codeforces",
+      "platformId": "2296L",
+      "title": "Library of Infinity",
+      "url": "https://codeforces.com/problemset/problem/2296/L",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [],
+      "patterns": [],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296J-janus-s-lock",
+      "platform": "codeforces",
+      "platformId": "2296J",
+      "title": "Janus's Lock",
+      "url": "https://codeforces.com/problemset/problem/2296/J",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "math",
+        "sortings"
+      ],
+      "patterns": [
+        "math",
+        "sortings"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296H-hannibal-s-hammocks",
+      "platform": "codeforces",
+      "platformId": "2296H",
+      "title": "Hannibal's Hammocks",
+      "url": "https://codeforces.com/problemset/problem/2296/H",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "geometry"
+      ],
+      "patterns": [
+        "geometry"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296F-final-answer",
+      "platform": "codeforces",
+      "platformId": "2296F",
+      "title": "Final Answer",
+      "url": "https://codeforces.com/problemset/problem/2296/F",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "games",
+        "math",
+        "probabilities"
+      ],
+      "patterns": [
+        "games",
+        "math"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296E-enchanted-typewriter",
+      "platform": "codeforces",
+      "platformId": "2296E",
+      "title": "Enchanted Typewriter",
+      "url": "https://codeforces.com/problemset/problem/2296/E",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "strings"
+      ],
+      "patterns": [
+        "strings"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296D-devops-best-practices-2",
+      "platform": "codeforces",
+      "platformId": "2296D",
+      "title": "DevOps Best Practices 2",
+      "url": "https://codeforces.com/problemset/problem/2296/D",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [],
+      "patterns": [],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296C-cactus-oracle",
+      "platform": "codeforces",
+      "platformId": "2296C",
+      "title": "Cactus Oracle",
+      "url": "https://codeforces.com/problemset/problem/2296/C",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "interactive",
+        "trees"
+      ],
+      "patterns": [
+        "interactive",
+        "trees"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296A-arcade-lights",
+      "platform": "codeforces",
+      "platformId": "2296A",
+      "title": "Arcade Lights",
+      "url": "https://codeforces.com/problemset/problem/2296/A",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "bitmasks",
+        "greedy"
+      ],
+      "patterns": [
+        "greedy"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2295G-shortest-statement-ever",
+      "platform": "codeforces",
+      "platformId": "2295G",
+      "title": "Shortest Statement Ever",
+      "url": "https://codeforces.com/problemset/problem/2295/G",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "combinatorics",
+        "math",
+        "number-theory"
+      ],
+      "patterns": [
+        "combinatorics",
+        "math"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2295D-big-jumps",
+      "platform": "codeforces",
+      "platformId": "2295D",
+      "title": "Big Jumps",
+      "url": "https://codeforces.com/problemset/problem/2295/D",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "bitmasks",
+        "constructive-algorithms"
+      ],
+      "patterns": [
+        "bitmasks",
+        "constructive algorithms"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2294C-double-split-experiment",
+      "platform": "codeforces",
+      "platformId": "2294C",
+      "title": "Double Split Experiment",
+      "url": "https://codeforces.com/problemset/problem/2294/C",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "brute-force",
+        "data-structures",
+        "math"
+      ],
+      "patterns": [
+        "brute force",
+        "data structures"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
       "id": "codeforces-2294B-koshary-ii",
       "platform": "codeforces",
       "platformId": "2294B",
@@ -47816,6 +48254,125 @@
       ],
       "patterns": [
         "greedy"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282J-shifting-points",
+      "platform": "codeforces",
+      "platformId": "2282J",
+      "title": "Shifting Points",
+      "url": "https://codeforces.com/problemset/problem/2282/J",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "*special"
+      ],
+      "patterns": [
+        "*special"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282I-devices-on-a-circle",
+      "platform": "codeforces",
+      "platformId": "2282I",
+      "title": "Devices on a Circle",
+      "url": "https://codeforces.com/problemset/problem/2282/I",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "*special"
+      ],
+      "patterns": [
+        "*special"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282H-minimum-initial-string",
+      "platform": "codeforces",
+      "platformId": "2282H",
+      "title": "Minimum Initial String",
+      "url": "https://codeforces.com/problemset/problem/2282/H",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "*special"
+      ],
+      "patterns": [
+        "*special"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282G-exam-preparation",
+      "platform": "codeforces",
+      "platformId": "2282G",
+      "title": "Exam Preparation",
+      "url": "https://codeforces.com/problemset/problem/2282/G",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "*special",
+        "greedy",
+        "two-pointers"
+      ],
+      "patterns": [
+        "greedy"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282D-exchange-log",
+      "platform": "codeforces",
+      "platformId": "2282D",
+      "title": "Exchange Log",
+      "url": "https://codeforces.com/problemset/problem/2282/D",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "*special",
+        "constructive-algorithms"
+      ],
+      "patterns": [
+        "*special",
+        "constructive algorithms"
       ],
       "companies": [],
       "level": "newbie",
@@ -86889,6 +87446,62 @@
       "source": "codeforces-api"
     },
     {
+      "id": "codeforces-2296G-garland-giveaway",
+      "platform": "codeforces",
+      "platformId": "2296G",
+      "title": "Garland Giveaway",
+      "url": "https://codeforces.com/problemset/problem/2296/G",
+      "difficulty": "1400",
+      "rating": 1400,
+      "topics": [
+        "dfs-and-similar",
+        "graphs",
+        "greedy",
+        "math",
+        "number-theory",
+        "trees"
+      ],
+      "patterns": [
+        "graphs"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296B-broken-log",
+      "platform": "codeforces",
+      "platformId": "2296B",
+      "title": "Broken Log",
+      "url": "https://codeforces.com/problemset/problem/2296/B",
+      "difficulty": "1400",
+      "rating": 1400,
+      "topics": [
+        "binary-search",
+        "brute-force",
+        "dfs-and-similar",
+        "graphs",
+        "math",
+        "number-theory"
+      ],
+      "patterns": [
+        "binary search"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
       "id": "codeforces-2292F-pink-black",
       "platform": "codeforces",
       "platformId": "2292F",
@@ -99295,6 +99908,104 @@
       "source": "codeforces-api"
     },
     {
+      "id": "codeforces-2296K-kirino-s-patrol",
+      "platform": "codeforces",
+      "platformId": "2296K",
+      "title": "Kirino's Patrol",
+      "url": "https://codeforces.com/problemset/problem/2296/K",
+      "difficulty": "1500",
+      "rating": 1500,
+      "topics": [
+        "data-structures",
+        "dp",
+        "geometry"
+      ],
+      "patterns": [
+        "dynamic programming"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2296I-ice-skating",
+      "platform": "codeforces",
+      "platformId": "2296I",
+      "title": "Ice Skating",
+      "url": "https://codeforces.com/problemset/problem/2296/I",
+      "difficulty": "1500",
+      "rating": 1500,
+      "topics": [
+        "binary-search",
+        "dp",
+        "two-pointers"
+      ],
+      "patterns": [
+        "dynamic programming"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2295E-division-path",
+      "platform": "codeforces",
+      "platformId": "2295E",
+      "title": "Division Path",
+      "url": "https://codeforces.com/problemset/problem/2295/E",
+      "difficulty": "1500",
+      "rating": 1500,
+      "topics": [
+        "dp",
+        "graphs"
+      ],
+      "patterns": [
+        "dynamic programming"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2295C-tedious-problem",
+      "platform": "codeforces",
+      "platformId": "2295C",
+      "title": "Tedious Problem",
+      "url": "https://codeforces.com/problemset/problem/2295/C",
+      "difficulty": "1500",
+      "rating": 1500,
+      "topics": [
+        "dp",
+        "greedy"
+      ],
+      "patterns": [
+        "dynamic programming"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
       "id": "codeforces-2294E-magnetic",
       "platform": "codeforces",
       "platformId": "2294E",
@@ -99336,32 +100047,6 @@
         "brute-force",
         "dfs-and-similar",
         "dp"
-      ],
-      "patterns": [
-        "dynamic programming"
-      ],
-      "companies": [],
-      "level": "specialist",
-      "status": "unseen",
-      "attempts": 0,
-      "confidence": 0,
-      "notes": "",
-      "mistakes": [],
-      "source": "codeforces-api"
-    },
-    {
-      "id": "codeforces-2294C-double-split-experiment",
-      "platform": "codeforces",
-      "platformId": "2294C",
-      "title": "Double Split Experiment",
-      "url": "https://codeforces.com/problemset/problem/2294/C",
-      "difficulty": "1500",
-      "rating": 1500,
-      "topics": [
-        "brute-force",
-        "data-structures",
-        "dp",
-        "math"
       ],
       "patterns": [
         "dynamic programming"
@@ -99618,6 +100303,57 @@
       ],
       "patterns": [
         "graphs"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282F-beacons",
+      "platform": "codeforces",
+      "platformId": "2282F",
+      "title": "Beacons",
+      "url": "https://codeforces.com/problemset/problem/2282/F",
+      "difficulty": "1500",
+      "rating": 1500,
+      "topics": [
+        "*special",
+        "dp",
+        "greedy"
+      ],
+      "patterns": [
+        "dynamic programming"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2282E-semester",
+      "platform": "codeforces",
+      "platformId": "2282E",
+      "title": "Semester",
+      "url": "https://codeforces.com/problemset/problem/2282/E",
+      "difficulty": "1500",
+      "rating": 1500,
+      "topics": [
+        "*special",
+        "binary-search",
+        "data-structures",
+        "dp"
+      ],
+      "patterns": [
+        "dynamic programming"
       ],
       "companies": [],
       "level": "specialist",
