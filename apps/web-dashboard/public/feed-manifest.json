@@ -1,29 +1,33 @@
 {
-  "updatedAt": "2026-12-14T07:56:21.144Z",
+  "updatedAt": "2026-12-21T14:00:44.726Z",
   "codeforces": {
-    "fetchedAt": "2026-12-14T07:55:15.829Z",
-    "count": 11585,
-    "newSinceLastFetch": 30,
+    "fetchedAt": "2026-12-21T13:59:36.621Z",
+    "count": 11612,
+    "newSinceLastFetch": 27,
     "sampleNew": [
-      "codeforces-2295F-monkey-jumps",
-      "codeforces-2295B-banana-boxes",
-      "codeforces-2295A-keys-and-lockers",
-      "codeforces-2282C-white-regions",
-      "codeforces-2282B-subscription-extensions",
-      "codeforces-2282A-nearest-exit",
-      "codeforces-2296M-matching-skies",
-      "codeforces-2296L-library-of-infinity"
+      "codeforces-2297E-array-generator",
+      "codeforces-2293C-suitable-pairs",
+      "codeforces-2293A-sticky-key",
+      "codeforces-2299N-convex-frogs",
+      "codeforces-2299M-cable-car-survey",
+      "codeforces-2299L-packing-hats",
+      "codeforces-2299J-ranking-llms",
+      "codeforces-2299I-the-hole-story"
     ]
   },
   "leetcode": {
-    "fetchedAt": "2026-12-14T07:56:21.144Z",
-    "count": 3348,
-    "newSinceLastFetch": 4,
+    "fetchedAt": "2026-12-21T14:00:44.726Z",
+    "count": 3356,
+    "newSinceLastFetch": 8,
     "sampleNew": [
-      "leetcode-longest-subsequence-with-prime-differences-i",
-      "leetcode-count-pairs-with-equal-digit-sum-and-index-gap",
-      "leetcode-longest-subsequence-with-prime-differences-ii",
-      "leetcode-smallest-balanced-split-queries"
+      "leetcode-sum-of-subarray-extremum-ratios-i",
+      "leetcode-total-character-score",
+      "leetcode-count-subarrays-with-exactly-two-equal-endpoints",
+      "leetcode-maximum-score-with-switching-and-decay-penalties-i",
+      "leetcode-sum-of-subarray-extremum-ratios-iii",
+      "leetcode-count-good-arrays",
+      "leetcode-sum-of-subarray-extremum-ratios-ii",
+      "leetcode-sum-of-subarray-extremum-ratios-iv"
     ]
   }
 }
